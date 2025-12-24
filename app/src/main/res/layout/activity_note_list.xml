@@ -17,13 +17,14 @@
             android:text="Mes Notes"
             android:textSize="24sp"
             android:textStyle="bold"
+            android:textColor="@color/text_primary"
             android:layout_marginBottom="16dp"/>
 
         <ListView
             android:id="@+id/listViewNotes"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:divider="@android:color/darker_gray"
+            android:divider="@color/text_secondary"
             android:dividerHeight="1dp"/>
 
     </LinearLayout>
@@ -35,6 +36,7 @@
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
         android:src="@android:drawable/ic_input_add"
-        app:backgroundTint="@android:color/holo_blue_dark"/>
+        app:backgroundTint="@color/primary"
+        app:tint="@color/surface"/> <!-- icône blanche sur fond primaire -->
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

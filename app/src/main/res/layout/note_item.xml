@@ -12,7 +12,7 @@
         android:layout_width="6dp"
         android:layout_height="match_parent"
         android:layout_marginEnd="12dp"
-        android:background="@android:color/holo_blue_dark"/>
+        android:background="@color/primary"/> <!-- couleur similaire au thème -->
 
     <LinearLayout
         android:layout_width="0dp"
@@ -27,7 +27,7 @@
             android:text="Titre de la note"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="@android:color/black"/>
+            android:textColor="@color/text_primary"/> <!-- couleur texte principale -->
 
         <TextView
             android:id="@+id/tvNoteDate"
@@ -36,7 +36,7 @@
             android:text="01/01/2025"
             android:textSize="14sp"
             android:layout_marginTop="4dp"
-            android:textColor="@android:color/darker_gray"/>
+            android:textColor="@color/text_secondary"/> <!-- couleur texte secondaire -->
 
     </LinearLayout>
 

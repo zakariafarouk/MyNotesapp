@@ -14,17 +14,18 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Détails de la Note"
+            android:text="Détails de la note"
             android:textSize="24sp"
             android:textStyle="bold"
+            android:textColor="@color/text_primary"
             android:layout_marginBottom="24dp"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Nom:"
+            android:text="Titre :"
             android:textSize="14sp"
-            android:textColor="@android:color/darker_gray"
+            android:textColor="@color/text_secondary"
             android:layout_marginBottom="4dp"/>
 
         <TextView
@@ -34,14 +35,15 @@
             android:text="Titre de la note"
             android:textSize="20sp"
             android:textStyle="bold"
+            android:textColor="@color/text_primary"
             android:layout_marginBottom="16dp"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Description:"
+            android:text="Description :"
             android:textSize="14sp"
-            android:textColor="@android:color/darker_gray"
+            android:textColor="@color/text_secondary"
             android:layout_marginBottom="4dp"/>
 
         <TextView
@@ -50,14 +52,15 @@
             android:layout_height="wrap_content"
             android:text="Description détaillée de la note"
             android:textSize="16sp"
+            android:textColor="@color/text_primary"
             android:layout_marginBottom="16dp"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Date:"
+            android:text="Date :"
             android:textSize="14sp"
-            android:textColor="@android:color/darker_gray"
+            android:textColor="@color/text_secondary"
             android:layout_marginBottom="4dp"/>
 
         <TextView
@@ -66,14 +69,15 @@
             android:layout_height="wrap_content"
             android:text="01/01/2025"
             android:textSize="16sp"
+            android:textColor="@color/text_primary"
             android:layout_marginBottom="16dp"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Priorité:"
+            android:text="Priorité :"
             android:textSize="14sp"
-            android:textColor="@android:color/darker_gray"
+            android:textColor="@color/text_secondary"
             android:layout_marginBottom="4dp"/>
 
         <TextView
@@ -83,6 +87,7 @@
             android:text="Haute"
             android:textSize="18sp"
             android:textStyle="bold"
+            android:textColor="@color/priority_high"
             android:layout_marginBottom="32dp"/>
 
         <Button
@@ -90,7 +95,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Retour"
-            android:backgroundTint="@android:color/holo_blue_dark"/>
+            android:textColor="@color/surface"
+            android:backgroundTint="@color/primary"/>
 
     </LinearLayout>
 

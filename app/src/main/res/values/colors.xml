@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Couleurs principales -->
-    <color name="primary">#6200EE</color>
-    <color name="primary_dark">#3700B3</color>
-    <color name="accent">#03DAC5</color>
+    <color name="primary">#673AB7</color>          <!-- violet légèrement plus doux -->
+    <color name="primary_dark">#512DA8</color>     <!-- violet foncé proche -->
+    <color name="accent">#00BFA5</color>          <!-- turquoise plus vif -->
 
     <!-- Priorités -->
-    <color name="priority_high">#F44336</color>
-    <color name="priority_medium">#FF9800</color>
-    <color name="priority_low">#4CAF50</color>
+    <color name="priority_high">#E53935</color>    <!-- rouge légèrement différent -->
+    <color name="priority_medium">#FB8C00</color>  <!-- orange légèrement plus chaud -->
+    <color name="priority_low">#43A047</color>     <!-- vert proche mais plus vif -->
 
     <!-- Fond et texte -->
-    <color name="background">#F5F5F5</color>
-    <color name="surface">#FFFFFF</color>
-    <color name="text_primary">#212121</color>
-    <color name="text_secondary">#757575</color>
+    <color name="background">#FAFAFA</color>      <!-- fond très clair, un peu plus doux -->
+    <color name="surface">#FFFFFF</color>         <!-- reste blanc -->
+    <color name="text_primary">#212121</color>    <!-- texte principal inchangé -->
+    <color name="text_secondary">#616161</color>  <!-- texte secondaire légèrement plus foncé -->
 </resources>
